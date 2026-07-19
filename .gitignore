@@ -1,0 +1,31 @@
+# Quantum chemistry files
+fchk/
+*.fchk
+*.fch
+*.chk
+bndmat.txt
+*.log
+
+# Generated reports
+*.xlsx
+
+# Multiwfn binary
+Multiwfn.exe
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
